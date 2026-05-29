@@ -1,0 +1,8 @@
+
+export default function AboutPage() {
+  return <div style={{ maxWidth: 500}}>About me: I’m a full-stack engineer with experience building production applications across web, mobile, and AI-powered systems. Over the last several years, I’ve worked heavily with React, Next.js, TypeScript, React Native, GraphQL, and backend APIs in fast-moving startup environments where engineers are expected to take ownership across the stack.
+
+    At Prokeep, I worked on customer-facing systems used in production and contributed to both frontend architecture and platform scalability initiatives. I led the initiative to migrate our React Native application off Expo after identifying long-term architectural and release limitations that were impacting development velocity and flexibility. That migration later enabled us to support more advanced native integrations, including enterprise SSO authentication flows using Microsoft authentication tooling. I also worked on improving production performance and reliability issues, including debugging excessive API requests and optimizing frontend state and network behavior.
+
+    Outside of work, I spend a lot of time building side projects focused on AI workflows and developer tooling. Most recently, I built a retrieval-augmented generation (RAG) application end-to-end using Next.js, backend APIs, vector search, embeddings, and semantic retrieval pipelines. One of the more interesting challenges was balancing retrieval quality, latency, and cost while maintaining a clean user experience.</div>;
+}
