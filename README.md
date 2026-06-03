@@ -1,3 +1,5 @@
+This was for a technical
+
 # 🐾 Pet Gallery App
 
 A responsive React + TypeScript gallery application that fetches and displays pets from an API. Users can browse, search, sort, select multiple pets, and estimate download sizes. Built as a front-end engineering exercise focusing on state management, performance, and UI design.
